@@ -4,16 +4,18 @@
   <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/agents/orchestra-hero-mobile-motion.es.svg">
   <source media="(max-width: 680px)" srcset="./assets/agents/orchestra-hero-mobile.es.svg">
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/agents/orchestra-hero-motion.es.svg">
-  <img src="./assets/agents/orchestra-hero.es.svg" width="100%" alt="Rafael Estiven Uribe Álvarez · Chief Agent Officer en formación · Orquestación de agentes de IA con LangGraph.js, MCP y RAG · Medellín, Colombia">
+  <img src="./assets/agents/orchestra-hero.es.svg" width="100%" alt="Rafael Estiven Uribe Álvarez · Chief Agent Officer en formación · Agentes de código con herdr · Node.js y TypeScript · Medellín, Colombia">
 </picture></h1>
 
 <div align="center">
 
-**Orquesto agentes de IA.** Soy desarrollador backend en Triario, donde construyo un stack multiagente guiado por especificaciones: convierte una especificación y sus registros de decisiones de arquitectura (ADR) en una herramienta funcional, hasta el despliegue.<br>Mi norte es ser **Chief Agent Officer** (director de agentes de IA): el rol que responde por la fuerza de trabajo de agentes de una empresa.
+**Orquesto agentes de código.** Soy desarrollador backend en Triario: coordino varios agentes de código en paralelo con herdr para llevar una herramienta desde su especificación y sus registros de decisiones de arquitectura (ADR) hasta el despliegue, y desarrollo agentes de IA en Node.js sobre APIs de modelos de lenguaje.<br>Mi norte es ser **Chief Agent Officer** (director de agentes de IA): el rol que responde por la fuerza de trabajo de agentes de una empresa.
 
 [![Chief Agent Officer en formación](https://img.shields.io/badge/Chief_Agent_Officer-en_formaci%C3%B3n-0c1a2c?style=for-the-badge&labelColor=0f4c81)][linkedin] [![Abierto a roles con agentes de IA](https://img.shields.io/badge/Abierto_a-roles_con_agentes_de_IA-0c1a2c?style=for-the-badge&labelColor=136f63)][email]
 
-![LangGraph.js](https://img.shields.io/badge/LangGraph.js-0c1a2c?style=for-the-badge&logo=langchain&logoColor=7dd3fc) ![LangChain.js](https://img.shields.io/badge/LangChain.js-0c1a2c?style=for-the-badge&logo=langchain&logoColor=7dd3fc) ![MCP](https://img.shields.io/badge/MCP-0c1a2c?style=for-the-badge&logo=modelcontextprotocol&logoColor=7dd3fc) ![RAG](https://img.shields.io/badge/RAG-0c1a2c?style=for-the-badge) ![OpenAI](https://img.shields.io/badge/OpenAI-0c1a2c?style=for-the-badge&logo=openai&logoColor=7dd3fc) ![Anthropic](https://img.shields.io/badge/Anthropic-0c1a2c?style=for-the-badge&logo=anthropic&logoColor=7dd3fc)
+![herdr](https://img.shields.io/badge/herdr-0c1a2c?style=for-the-badge&logo=gnometerminal&logoColor=7dd3fc) ![OpenAI API](https://img.shields.io/badge/OpenAI_API-0c1a2c?style=for-the-badge&logo=openai&logoColor=7dd3fc) ![Anthropic API](https://img.shields.io/badge/Anthropic_API-0c1a2c?style=for-the-badge&logo=anthropic&logoColor=7dd3fc) ![Git](https://img.shields.io/badge/Git_worktrees-0c1a2c?style=for-the-badge&logo=git&logoColor=7dd3fc)
+
+![aprendiendo LangChain.js](https://img.shields.io/badge/aprendiendo-LangChain.js-1b2b3d?style=for-the-badge&labelColor=33475b&logo=langchain&logoColor=9fb3c8) ![aprendiendo LangGraph.js](https://img.shields.io/badge/aprendiendo-LangGraph.js-1b2b3d?style=for-the-badge&labelColor=33475b&logo=langchain&logoColor=9fb3c8) ![aprendiendo MCP](https://img.shields.io/badge/aprendiendo-MCP-1b2b3d?style=for-the-badge&labelColor=33475b&logo=modelcontextprotocol&logoColor=9fb3c8) ![aprendiendo RAG](https://img.shields.io/badge/aprendiendo-RAG-1b2b3d?style=for-the-badge&labelColor=33475b)
 
 ![Node.js](https://img.shields.io/badge/Node.js-0c1a2c?style=for-the-badge&logo=nodedotjs&logoColor=5eead4) ![TypeScript](https://img.shields.io/badge/TypeScript-0c1a2c?style=for-the-badge&logo=typescript&logoColor=5eead4) ![Python](https://img.shields.io/badge/Python-0c1a2c?style=for-the-badge&logo=python&logoColor=5eead4) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0c1a2c?style=for-the-badge&logo=springboot&logoColor=5eead4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0c1a2c?style=for-the-badge&logo=postgresql&logoColor=5eead4)
 
@@ -23,10 +25,10 @@
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/agents/spec-to-deploy-motion.es.svg">
-  <img src="./assets/agents/spec-to-deploy.es.svg" width="100%" alt="Pipeline multiagente: una especificación y sus ADR llegan a un orquestador, que reparte el trabajo entre agentes de planeación, código y revisión con herramientas MCP y contexto RAG; el resultado pasa por CI/CD y se despliega.">
+  <img src="./assets/agents/spec-to-deploy.es.svg" width="100%" alt="Pipeline multiagente: una especificación y sus ADR llegan a un orquestador, que corre agentes de planeación, código y revisión en paneles paralelos de herdr, cada uno en su propia worktree de git; el resultado pasa por CI/CD y se despliega.">
 </picture>
 
-En **Triario** diseño flujos multiagente en **Node.js y TypeScript** con **LangChain.js y LangGraph.js**: un orquestador planifica el trabajo y reparte tareas a subagentes especializados, que llegan a APIs internas y externas mediante **MCP** y tool calling de OpenAI/Anthropic, y toman el contexto del proyecto con **RAG** y búsqueda vectorial.
+En **Triario** trabajo de dos formas: coordino varios agentes de código en paralelo con **herdr**, cada uno en su propia rama o worktree de git y con sesiones persistentes (también por SSH), para llevar una herramienta de la especificación y los ADR al despliegue; y desarrollo **agentes de IA en Node.js y TypeScript** que consumen APIs de modelos de lenguaje (OpenAI/Anthropic). Ahora estoy aprendiendo LangChain.js, LangGraph.js, MCP y RAG.
 
 [Abrir la animación del pipeline][replay-pipeline-es]
 
@@ -35,9 +37,9 @@ En **Triario** diseño flujos multiagente en **Node.js y TypeScript** con **Lang
 Las empresas empiezan a tratar a sus agentes de IA como una fuerza de trabajo, y alguien tiene que responder por ella de principio a fin.<br>Ese es el rol para el que me preparo, desde el código:
 
 **Estrategia** · Empezar por especificaciones y ADR, no por prompts<br>
-**Orquestación** · Un orquestador con subagentes especializados (LangGraph.js, MCP)<br>
+**Orquestación** · Varios agentes de código en paralelo con herdr, cada uno en su worktree<br>
 **Trazabilidad** · Cada cambio se remonta a una decisión registrada<br>
-**Entrega** · Contexto con RAG, CI/CD y despliegue con AWS y Docker
+**Entrega** · CI/CD y despliegue con AWS y Docker
 
 ## <samp>Credenciales</samp>
 
@@ -102,7 +104,7 @@ En un proyecto de clase, mi equipo hizo una prueba piloto con pix2pix usando par
 
 ## <samp>Competencias técnicas</samp>
 
-<img src="./assets/icons/network.svg" width="18" height="18" alt=""> **Agentes de IA** · LangChain.js y LangGraph.js para flujos multiagente, MCP y tool calling de OpenAI/Anthropic para integraciones, y RAG con búsqueda vectorial para el contexto.
+<img src="./assets/icons/network.svg" width="18" height="18" alt=""> **Agentes de IA** · herdr para coordinar varios agentes de código en paralelo (una worktree por agente, sesiones persistentes) y agentes en Node.js sobre APIs de LLM. En aprendizaje: LangChain.js, LangGraph.js, MCP y RAG.
 
 <img src="./assets/icons/code.svg" width="18" height="18" alt=""> **Lenguajes** · TypeScript y JavaScript (Node.js), Python, Java, C# y SQL.
 
@@ -118,7 +120,7 @@ En un proyecto de clase, mi equipo hizo una prueba piloto con pix2pix usando par
 
 ## <samp>Experiencia y formación</samp>
 
-**Triario · Desarrollador backend** · desde octubre de 2026<br>Construyo un stack multiagente guiado por especificaciones con Node.js, TypeScript, LangChain.js y LangGraph.js: un orquestador enruta tareas a subagentes especializados, las integraciones pasan por MCP y tool calling, y RAG les da a los agentes el contexto del proyecto.
+**Triario · Desarrollador backend** · desde octubre de 2026<br>Coordino agentes de código en paralelo con herdr (una rama o worktree por agente, sesiones persistentes) para construir herramientas desde una especificación y sus ADR hasta el despliegue, y desarrollo servicios backend y agentes de IA en Node.js/TypeScript sobre APIs de LLM.
 
 **Eco-Tributario · Desarrollador full stack junior**<br>Desarrollé la interfaz local de facturación e integré el sistema administrativo Saint con la DIAN mediante Spring Boot para la facturación electrónica.
 
@@ -141,7 +143,7 @@ Estoy abierto a roles de ingeniería de agentes de IA y desarrollo backend, en C
 
 [LinkedIn][linkedin] · [estiven9512@gmail.com][email] · [Perfil profesional en Himalayas][himalayas]
 
-<sub>Las animaciones son SVG hechos a mano: en la portada, el nombre funciona como orquestador y los mensajes viajan entre agentes y herramientas. Tipografía: Space Mono (SIL Open Font License).</sub>
+<sub>Las animaciones son SVG hechos a mano: en la portada, el nombre funciona como orquestador y los mensajes viajan entre los agentes de código y el flujo de entrega. Tipografía: Space Mono (SIL Open Font License).</sub>
 
 </div>
 

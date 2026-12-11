@@ -11,15 +11,15 @@ W, H, CY = 920, 268, 140
 
 TEXT = {
     "en": {"head": "spec-driven multi-agent pipeline", "tail": "traceable from spec to deploy",
-           "orch": "orchestrator", "context": "rag · vector store", "tools": "mcp tools",
+           "orch": "orchestrator", "context": "git worktrees", "tools": "herdr · parallel panes",
            "desc": "A specification and its architecture decision records go to an orchestrator, which "
-                   "delegates to planner, coder and reviewer agents that use MCP tools and RAG context; "
-                   "the result passes CI/CD and is deployed."},
+                   "runs planner, coder and reviewer agents in parallel herdr panes, each on its own git "
+                   "worktree; the result passes CI/CD and is deployed."},
     "es": {"head": "pipeline multiagente guiado por especificaciones", "tail": "trazable de la spec al despliegue",
-           "orch": "orquestador", "context": "rag · base vectorial", "tools": "herramientas mcp",
+           "orch": "orquestador", "context": "git worktrees", "tools": "herdr · paneles en paralelo",
            "desc": "Una especificación y sus registros de decisiones de arquitectura llegan a un orquestador, "
-                   "que delega en agentes de planeación, código y revisión con herramientas MCP y contexto RAG; "
-                   "el resultado pasa por CI/CD y se despliega."},
+                   "que corre agentes de planeación, código y revisión en paneles paralelos de herdr, cada uno "
+                   "en su propia worktree de git; el resultado pasa por CI/CD y se despliega."},
 }
 
 

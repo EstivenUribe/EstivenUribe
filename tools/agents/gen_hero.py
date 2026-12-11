@@ -14,37 +14,36 @@ T = 4.8  # one orchestration cycle (s)
 TEXT = {
     "en": {
         "title": "CHIEF AGENT OFFICER · IN THE MAKING",
-        "stack": "AI agent orchestration · LangGraph.js · MCP · RAG",
-        "status": "orchestrator online · 4 agents · 4 mcp tools",
+        "stack": "AI coding agents with herdr · Node.js / TypeScript",
+        "status": "orchestrator online · 4 agents · 4 worktrees",
         "status_short": "orchestrator online",
         "hub": "orchestrator",
-        "desc": "Rafael Estiven Uribe Álvarez, Chief Agent Officer in the making. AI agent orchestration "
-                "with LangGraph.js, MCP and RAG. The name sits at the centre as the orchestrator; "
-                "messages travel to agents and MCP tools and back.",
+        "desc": "Rafael Estiven Uribe Álvarez, Chief Agent Officer in the making. AI coding agents "
+                "coordinated with herdr, Node.js and TypeScript. The name sits at the centre as the "
+                "orchestrator; messages travel to coding agents and the delivery pipeline and back.",
     },
     "es": {
         "title": "CHIEF AGENT OFFICER · EN FORMACIÓN",
-        "stack": "Orquestación de agentes de IA · LangGraph.js · MCP · RAG",
-        "status": "orquestador en línea · 4 agentes · 4 herramientas mcp",
+        "stack": "Agentes de código con herdr · Node.js / TypeScript",
+        "status": "orquestador en línea · 4 agentes · 4 worktrees",
         "status_short": "orquestador en línea",
         "hub": "orquestador",
-        "desc": "Rafael Estiven Uribe Álvarez, Chief Agent Officer en formación. Orquestación de agentes "
-                "de IA con LangGraph.js, MCP y RAG. El nombre está al centro como orquestador; los "
-                "mensajes viajan a los agentes y a las herramientas MCP y regresan.",
+        "desc": "Rafael Estiven Uribe Álvarez, Chief Agent Officer en formación. Agentes de código "
+                "coordinados con herdr, Node.js y TypeScript. El nombre está al centro como orquestador; "
+                "los mensajes viajan a los agentes de código y al flujo de entrega y regresan.",
     },
 }
 PROMPT = "> orchestrate --spec SPEC.md --adr docs/adr/"
 
 ICONS = {
     "planner": "M-5 -4h10M-5 0h10M-5 4h6",
-    "researcher": "M2.6 2.6L5.5 5.5M-1 -4.6a3.6 3.6 0 1 0 0.01 0z",
     "coder": "M-2.5 -4.5L-6.5 0L-2.5 4.5M2.5 -4.5L6.5 0L2.5 4.5",
+    "tester": "M-2.5 -6.5h5M-1.5 -6.5v4L-6 5.2c-.4.8.1 1.3.9 1.3h10.2c.8 0 1.3-.5.9-1.3L1.5 -2.5v-4M-4.2 2.5h8.4",
     "reviewer": "M-5.5 0L-1.8 3.8L5.5 -4.2",
-    "mcp": "M-3 -6.5v4M3 -6.5v4M-5.5 -2.5h11v2.5a5.5 5.5 0 0 1 -11 0zM0 3v3.5",
-    "apis": "M-2.5 -6.5c-2 0-2.2 1-2.2 3s-.8 3.5-2.3 3.5c1.5 0 2.3 1.5 2.3 3.5s.2 3 2.2 3"
-            "M2.5 -6.5c2 0 2.2 1 2.2 3s.8 3.5 2.3 3.5c-1.5 0-2.3 1.5-2.3 3.5s-.2 3-2.2 3",
-    "vector db": "M-5.5 -4a5.5 2.2 0 1 0 11 0a5.5 2.2 0 1 0 -11 0M-5.5 -4v8c0 1.2 2.5 2.2 5.5 2.2s5.5-1 5.5-2.2v-8"
-                 "M-5.5 0c0 1.2 2.5 2.2 5.5 2.2s5.5-1 5.5-2.2",
+    "worktrees": "M-5.3 -5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M-5.3 5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+                 "M1.7 -2.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M-3.5 -3.2V3.2M3.5 -0.7C3.5 2 -3.5 1 -3.5 3.2",
+    "git": "M-7 0h3.6M3.4 0H7M-3.4 0a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0",
+    "ci/cd": "M5.5 0a5.5 5.5 0 1 1 -1.6 -3.9M5.5 -5.5v4h-4",
     "deploy": "M0 4V-6M-4 -2L0 -6L4 -2M-5.5 6.5h11",
 }
 
@@ -198,8 +197,8 @@ def desktop(lang, motion):
     ts, txt, W, H = Typesetter(), TEXT[lang], 920, 300
     body, defs = [], []
     hubL, hubR, r = (266, 124), (654, 124), 17
-    left = [("planner", 182, 62, -27), ("researcher", 104, 106, -27), ("coder", 104, 172, 31), ("reviewer", 182, 216, 31)]
-    right = [("mcp", 738, 62, -27), ("apis", 816, 106, -27), ("vector db", 816, 172, 31), ("deploy", 738, 216, 31)]
+    left = [("planner", 182, 62, -27), ("coder", 104, 106, -27), ("tester", 104, 172, 31), ("reviewer", 182, 216, 31)]
+    right = [("worktrees", 738, 62, -27), ("git", 816, 106, -27), ("ci/cd", 816, 172, 31), ("deploy", 738, 216, 31)]
     order = [left[0], right[0], left[1], right[1], left[2], right[2], left[3], right[3]]
     offsets = {n[0]: i * (T / 8) for i, n in enumerate(order)}
     for group, hub, side in ((left, hubL, -1), (right, hubR, 1)):
@@ -236,7 +235,7 @@ def mobile(lang, motion):
     ts, txt, W, H = Typesetter(), TEXT[lang], 460, 440
     body, defs = [], []
     hub, r = (230, 132), 15
-    names = ["planner", "researcher", "coder", "mcp", "vector db", "deploy"]
+    names = ["planner", "coder", "tester", "worktrees", "ci/cd", "deploy"]
     angles = [165, 135, 105, 75, 45, 15]
     offsets = {n: i * (T / 6) for i, n in enumerate(names)}
     pts = []
